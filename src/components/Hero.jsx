@@ -18,14 +18,17 @@ function Hero() {
           </div>
           <div className="hero-stats">
             <div className="stat">
+              <span className="stat-icon">👥</span>
               <span className="stat-number">500+</span>
               <span className="stat-label">Students Taught</span>
             </div>
             <div className="stat">
+              <span className="stat-icon">✨</span>
               <span className="stat-number">10+</span>
               <span className="stat-label">Years Experience</span>
             </div>
             <div className="stat">
+              <span className="stat-icon">🏆</span>
               <span className="stat-number">95%</span>
               <span className="stat-label">Success Rate</span>
             </div>

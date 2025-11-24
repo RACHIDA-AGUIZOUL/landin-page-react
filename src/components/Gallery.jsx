@@ -5,7 +5,7 @@ function Gallery() {
     <section className="gallery" id="gallery">
       <div className="gallery-container">
         <div className="gallery-header">
-          <h2>Student Work & Examples</h2>
+          <h2><span className="section-icon">🎨</span> Student Work & Examples</h2>
           <p>See the amazing progress our students make and examples of professional fashion illustration</p>
         </div>
         

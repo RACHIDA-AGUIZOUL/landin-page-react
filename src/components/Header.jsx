@@ -5,6 +5,7 @@ function Header() {
     <header className="header">
       <div className="container">
         <div className="logo">
+          <span className="logo-icon">👗</span>
           <h2>Aguizoul Fashion Academy</h2>
         </div>
         <nav className="nav">

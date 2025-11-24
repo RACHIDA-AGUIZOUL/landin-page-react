@@ -18,17 +18,17 @@ function Features() {
       description: "Understand proportions, poses, and how fabric drapes on the human form."
     },
     {
-      icon: "�",
+      icon: "📏",
       title: "Technical Flats",
       description: "Create precise technical drawings for manufacturing and pattern making."
     },
     {
-      icon: "🌟",
+      icon: "💎",
       title: "Personal Style",
       description: "Develop your unique artistic voice while maintaining professional standards."
     },
     {
-      icon: "📚",
+      icon: "🎓",
       title: "Complete Curriculum",
       description: "From beginner basics to advanced portfolio development in structured lessons."
     }

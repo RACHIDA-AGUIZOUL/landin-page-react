@@ -6,7 +6,7 @@ function About() {
       <div className="about-container">
         <div className="about-content">
           <div className="about-text">
-            <h2>About Aguizoul Fashion Academy</h2>
+            <h2><span className="section-icon">🏛️</span> About Aguizoul Fashion Academy</h2>
             <p className="about-intro">
               With over 10 years of experience in fashion illustration and design education, 
               our academy has helped hundreds of aspiring designers develop their skills and 
